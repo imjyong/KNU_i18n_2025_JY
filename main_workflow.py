@@ -22,7 +22,7 @@ def extract_diff_msgids(before_pot, after_pot):
     before_ids = {entry.id for entry in before_catalog if entry.id}
     changed_entries = [entry for entry in after_catalog if entry.id and entry.id not in before_ids]
 
-    print(f"🔍 변경된 msgid 수: {len(changed_entries)}")
+    print(f"변경된 msgid 수: {len(changed_entries)}")
     return changed_entries, after_catalog
 
 
@@ -43,23 +43,23 @@ def main():
 
         print(f"\n===== [{id_name}] 처리 중 =====")
 
-        # 🔹 before POT 생성
+        # before POT 생성
         subprocess.run(["git", "-C", repo_path, "checkout", before_hash], check=True)
         before_pot = os.path.join(POT_DIR, f"{id_name}_before.pot")
         rst_to_pot(os.path.join(repo_path, "doc", "source"), before_pot)
 
-        # 🔹 after POT 생성
+        # after POT 생성
         subprocess.run(["git", "-C", repo_path, "checkout", after_hash], check=True)
         after_pot = os.path.join(POT_DIR, f"{id_name}_after.pot")
         rst_to_pot(os.path.join(repo_path, "doc", "source"), after_pot)
 
-        # 🔹 POT 비교 → 변경된 msgid 추출
+        # POT 비교 → 변경된 msgid 추출
         changed_entries, after_catalog = extract_diff_msgids(before_pot, after_pot)
 
-        # 🔹 result PO 경로 계산
+        # result PO 경로 계산
         result_path = os.path.join(RESULT_DIR, f"{id_name}_result.po")
 
-        # 🔹 번역 수행 + PO 저장
+        # 번역 수행 + PO 저장
         start_time = time.time()
         translate_pot_file(
             before_pot_path=before_pot,
@@ -71,10 +71,9 @@ def main():
         print(f"🕒 번역 완료 (소요: {end_time - start_time:.2f}s)")
         print(f"✅ 결과 저장 완료 → {result_path}")
 
-        # 🔹 브랜치 복귀
+        # 브랜치 복귀
         subprocess.run(["git", "-C", repo_path, "checkout", MASTER_BRANCH], check=True)
 
-    # 🔹 모든 타겟 처리 완료 메시지
     print("\n🎯 모든 타겟 처리 완료!")
 
 
