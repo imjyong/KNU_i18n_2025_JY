@@ -1,0 +1,95 @@
+{
+  "repo_path": "./nova-repo",
+  "model_name": "llama3",
+  "targets": [
+    {
+      "id_name": "nova-vdpa",
+      "before_hash": "627af67f5e631e8e1b23aa1527517a6cd6abd462",
+      "after_hash": "95f96ed3aa201bc5b90e589b288fa4039bc9c0d2",
+      "sphinx_source_dir": "doc/source",
+      "sphinx_pot_output_dir": "doc/source/locale",
+      "pot_filename": "nova-admin.pot"
+    },
+    {
+      "id_name": "nova-virtual-gpu",
+      "before_hash": "10234d5926d5f26d7daaafbf254b7e823a36687c",
+      "after_hash": "44490142be5c20389703aeed54edca28f27c43c0",
+      "sphinx_source_dir": "doc/source",
+      "sphinx_pot_output_dir": "doc/source/locale",
+      "pot_filename": "nova-admin.pot"
+    },
+    {
+      "id_name": "nova-config-drive",
+      "before_hash": "74aebe0d4e5a978a40011e890aee9e70e98246c4",
+      "after_hash": "92a432fde7967f83e9c803c6a95b8f2893a6cc35",
+      "sphinx_source_dir": "doc/source",
+      "sphinx_pot_output_dir": "doc/source/locale",
+      "pot_filename": "nova-admin.pot"
+    },
+    {
+      "id_name": "nova-vendordata",
+      "before_hash": "74aebe0d4e5a978a40011e890aee9e70e98246c4",
+      "after_hash": "92a432fde7967f83e9c803c6a95b8f2893a6cc35",
+      "sphinx_source_dir": "doc/source",
+      "sphinx_pot_output_dir": "doc/source/locale",
+      "pot_filename": "nova-admin.pot"
+    },
+    {
+      "id_name": "nova-metadata-service",
+      "before_hash": "74aebe0d4e5a978a40011e890aee9e70e98246c4",
+      "after_hash": "92a432fde7967f83e9c803c6a95b8f2893a6cc35",
+      "sphinx_source_dir": "doc/source",
+      "sphinx_pot_output_dir": "doc/source/locale",
+      "pot_filename": "nova-admin.pot"
+    },
+    {
+      "id_name": "nova-resource-limits",
+      "before_hash": "3de7fb7c327db348d04d15d4cd3c4f811a336126",
+      "after_hash": "8528eaa60215f4e847d978cd69563f5c15a0cb80",
+      "sphinx_source_dir": "doc/source",
+      "sphinx_pot_output_dir": "doc/source/locale",
+      "pot_filename": "nova-admin.pot"
+    },
+    {
+      "id_name": "nova-down-cells",
+      "before_hash": "d2a87a44468f91d5a468e1262e7e2fd8c7add35c",
+      "after_hash": "833af5c9bf6178e7c7a7dc4ed9db4f9ae7533cd8",
+      "sphinx_source_dir": "api-guide/source",
+      "sphinx_pot_output_dir": "api-guide/source/locale",
+      "pot_filename": "api-guide.pot"
+    },
+    {
+      "id_name": "nova-security-groups",
+      "before_hash": "da1c40dae9e73f8d57cca6bd38844b23f65d9db3",
+      "after_hash": "cef74cbd1087f00ac30ab5ea4ab32836543bbc3f",
+      "sphinx_source_dir": "doc/source",
+      "sphinx_pot_output_dir": "doc/source/locale",
+      "pot_filename": "nova-user.pot"
+    },
+    {
+      "id_name": "nova-aggregates",
+      "before_hash": "2c6542948f1f57c1a8a8faec1ba61800eaddff2a",
+      "after_hash": "5c5927a3d25de4ee6fefc5db5333ccfd66b14959",
+      "sphinx_source_dir": "doc/source",
+      "sphinx_pot_output_dir": "doc/source/locale",
+      "pot_filename": "nova-admin.pot"
+    },
+    {
+      "id_name": "nova-mitaka",
+      "before_hash": "89470970474357b23ab691ee534b34806fdf40af",
+      "after_hash": "857b5003ccc0b37f4642ed77d9f0d08f9ee28dfb",
+      "sphinx_source_dir": "releasenotes/source",
+      "sphinx_pot_output_dir": "releasenotes/source/locale",
+      "pot_filename": "releasenotes.pot"
+    },
+    {
+      "id_name": "nova-newton",
+      "before_hash": "89470970474357b23ab691ee534b34806fdf40af",
+      "after_hash": "857b5003ccc0b37f4642ed77d9f0d08f9ee28dfb",
+      "sphinx_source_dir": "releasenotes/source",
+      "sphinx_pot_output_dir": "releasenotes/source/locale",
+      "pot_filename": "releasenotes.pot"
+    }
+  ]
+}
+
