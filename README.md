@@ -17,10 +17,11 @@
 |------------|------|
 | `nova-repo/` | 번역 대상이 되는 Nova repo 전체 파싱 폴더 |
 | `commit_config.json` | 번역 대상 OpenStack repo의 분량 별 커밋 정보 |
-| `main_workflow.py` | 전체 파이프라인 실행 스크립트 |
-| `file_converter.py` | RST → POT 변환 로직 |
-| `translator.py` | LLM 기반 번역 로직 |
 | `conf_temp.py` | Sphinx 설정 템플릿 파일 |
+| `file_converter.py` | RST → POT 변환 로직 |
+| `main_workflow.py` | 전체 파이프라인 실행 스크립트 |
+| `translator.py` | LLM 기반 번역 로직 |
+
 
 # Maintenance
 
